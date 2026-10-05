@@ -114,4 +114,6 @@ This indicates strong predictive performance and meaningful pattern learning.
 ## 👨‍💻 Author
 Sarthak Singh  
 Email: sarthaksinghkv@gmail.com 
+Kananpreet Singh Mahendra
+Email: kananpreetmahendra@gmail.com
 
